@@ -12,12 +12,12 @@ It just exists, and I think it's better to name it 'just-exist'.
 
 This is a philosophical response to the phenomenon of "over-functionality" and "excessive bloating" in contemporary industrial software.
 
-Nowadays, an app can be a video player, an e-commerce platform, a social network, a live streaming tool, a game center... It tries to be everything, but it is no longer "itself".
+Nowadays, an app may possess these functions simultaneously: video player, e-commerce platform, social network, live streaming tool, game center... It tries to become everything, but it is no longer "itself".
 Functional overlays and interdependencies, when users open an app, it feels like stepping into an unknown universe.
 
 And this software chooses: **Do nothing**.
 
-It does not output, interact, store, or connect to the internet. It only does one thing: exist. You run it, it exists for a moment, and then disappears. It leaves no trace, consumes no resources, and conveys no meaning.
+It does not interact, store, or connect to the internet. It only does one thing: exist. You run it, it exists for a moment, and then disappears. It leaves no trace, consumes no resources, and conveys no meaning.
 
 Its sole behavior is to exist as a compiled, executable entity. Running it will expose you to an absolute "silence" - not an absence, but a deliberate, pure state of being.
 
@@ -68,7 +68,7 @@ This repository on GitHub is only for introduction. Welcome to visit the main re
 
 ---
 
-*This project is a conceptual work and also a joke - a serious joke. *
+*This project is a conceptual work and also a joke - a serious joke.*
 
 ## Licence
 MIT

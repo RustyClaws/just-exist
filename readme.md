@@ -13,6 +13,7 @@ It just exists, and I think it's better to name it 'just-exist'.
 This is a philosophical response to the phenomenon of "over-functionality" and "excessive bloating" in contemporary industrial software.
 
 Nowadays, an app may possess these functions simultaneously: video player, e-commerce platform, social network, live streaming tool, game center... It tries to become everything, but it is no longer "itself".
+
 Functional overlays and interdependencies, when users open an app, it feels like stepping into an unknown universe.
 
 And this software chooses: **Do nothing**.
@@ -26,7 +27,10 @@ Its sole behavior is to exist as a compiled, executable entity. Running it will 
 
 > "Existence precedes essence." - Jean-Paul Sartre
 
-This software has no inherent purpose. It wasn't designed to solve any specific problem, lacks functionality, doesn't have a user persona, and doesn't have a business model. It exists first, and then - nothing happens.
+This software has no inherent purpose. It wasn't designed to solve any specific problem, lacks functionality, doesn't have a user persona, and doesn't have a business model. 
+
+It exists first, and then - nothing happens.
+
 It's not a tool. It's a conceptual work crafted from code.
 
 - **Function as Noise**: In an era of excess functionality, blankness itself serves as a powerful statement.

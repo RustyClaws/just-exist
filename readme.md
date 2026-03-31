@@ -24,7 +24,7 @@ Its sole behavior is to exist as a compiled, executable entity. Running it will 
 
 ## Design philosophy
 
-"Existence precedes essence." - Jean-Paul Sartre
+> "Existence precedes essence." - Jean-Paul Sartre
 
 This software has no inherent purpose. It wasn't designed to solve any specific problem, lacks functionality, doesn't have a user persona, and doesn't have a business model. It exists first, and then - nothing happens.
 It's not a tool. It's a conceptual work crafted from code.
@@ -42,7 +42,7 @@ It's not a tool. It's a conceptual work crafted from code.
 
 ## Run it
 
-1. Download the executable file from the [Releases](link to your Releases page) page.
+1. Download the executable file from the [Releases](https://codeberg.org/chillparty/software/releases) page.
 2. Run it in the terminal:
 
 ```bash
@@ -63,12 +63,12 @@ After running, the program will exit silently, leaving no logs, caches, or trace
 
 The main repository of this project is located at [Codeberg](https://codeberg.org/chillparty/software). It serves as the core venue for philosophical speculation and technical discussion within the project.
 
-This repository on GitHub is only a mirror. Welcome to visit the main repository and participate in conversations about the essence of software.
+This repository on GitHub is only for introduction. Welcome to visit the main repository and participate in conversations about software and existentialism..
 
 
 ---
 
-*This project is a conceptual work and also a joke - a very, very serious joke. *
+*This project is a conceptual work and also a joke - a serious joke. *
 
 ## Licence
 MIT
